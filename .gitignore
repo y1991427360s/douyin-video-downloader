@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# 视频文件（不上传到GitHub）
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Cookie和敏感信息
+*_cookies.txt
+cookies.txt
+.env
